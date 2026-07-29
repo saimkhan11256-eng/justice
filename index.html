@@ -1,1 +1,610 @@
+<!doctype html>
+<html lang="en">
 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justice | Law Firm</title>
+  <link rel="stylesheet" href="./header.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <style>
+    /* base reset & mobile-first overrides */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: #fcf8f3;
+    }
+
+    /* header */
+    .parent {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      background: #1e1a16;
+      padding: 16px 28px;
+      gap: 12px 20px;
+    }
+    .img img { height: 40px; width: auto; }
+    .anker {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .anker a {
+      color: #ddd;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .anker a:hover { color: #a0876e; }
+    .iconbutton {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .iconbutton i { font-size: 1.2rem; cursor: pointer; }
+    .iconbutton button {
+      background: #a0876e;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 40px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    /* hero section */
+    .imgg {
+      background: linear-gradient(145deg, #1e1a16 0%, #2a241e 100%);
+      padding: 40px 24px 20px;
+    }
+    .heading1and2 { max-width: 800px; margin: 0 auto; }
+    .deserve { font-size: 3.2rem; font-weight: 700; color: #fff; line-height: 1.1; }
+    .fair { font-size: 3.2rem; font-weight: 700; color: #a0876e; line-height: 1.2; }
+    .legal { color: #ccc; font-size: 1.1rem; margin: 12px 0 20px; }
+    .herosection-buttons { display: flex; flex-wrap: wrap; gap: 16px; }
+    .button1 {
+      background: #a0876e;
+      border: none;
+      padding: 14px 34px;
+      border-radius: 40px;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .button2 {
+      background: transparent;
+      border: 2px solid #a0876e;
+      padding: 12px 34px;
+      border-radius: 40px;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .line {
+      width: 70px;
+      height: 3px;
+      background: #a0876e;
+      margin: 12px 0 18px;
+    }
+    .nextsection {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px 40px;
+      color: #f0ece6;
+      font-size: 1.05rem;
+      margin-top: 12px;
+    }
+    .nextsection i { margin-right: 8px; color: #a0876e; font-size: 1.3rem; }
+    .nextsection span { color: #a0876e; }
+
+    /* lion / second hero */
+    .lion {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 0 10px;
+      border-top: 1px solid #3e3831;
+      margin-top: 30px;
+      gap: 20px;
+    }
+    .lionson h3 { color: #fff; font-size: 1.8rem; font-weight: 600; }
+    .dau { color: #b5aea5; font-size: 0.98rem; line-height: 1.6; }
+
+    /* third & fourth */
+    .big-head {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px 60px;
+      margin: 40px 0 20px;
+    }
+    .headof-thirdfourth, .headof-fifthsixth {
+      flex: 1 1 260px;
+    }
+    .third-parent, .fourth, .fifth-parent, .sixth-parent {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 6px;
+    }
+    .third-parent i, .fourth i, .fifth-parent i, .sixth-parent i {
+      font-size: 2rem;
+      color: #a0876e;
+      width: 40px;
+    }
+    .get, .rates, .expert, .review {
+      color: #fff;
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+    .tortor, .morbi, .diam, .congue {
+      color: #b5aea5;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      padding-left: 54px;
+    }
+
+    /* stats */
+    .father-inspect {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      background: #1e1a16;
+      padding: 40px 20px;
+      border-radius: 20px;
+      margin: 20px 0;
+      gap: 20px;
+    }
+    .father-inspect div { text-align: center; min-width: 100px; }
+    .father-inspect h4 { font-size: 2.4rem; color: #a0876e; }
+    .father-inspect p { color: #ccc; font-weight: 500; }
+
+    /* medium background */
+    .medium-background {
+      background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiMxZTFhMTYiLz48L3N2Zz4=');
+      background-size: cover;
+      background-color: #1e1a16;
+      margin: 20px 0;
+      border-radius: 28px;
+      padding: 20px 20px 40px;
+    }
+    .medium-color {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .line-two {
+      width: 70px;
+      height: 3px;
+      background: #a0876e;
+      margin: 0 auto 20px;
+    }
+    .practice h1 {
+      color: #fff;
+      font-size: 2.6rem;
+      text-align: center;
+    }
+    .both-head {
+      text-align: center;
+      color: #b5aea5;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .head-icons, .head-iconstwo, .head-iconsthree {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px 50px;
+    }
+    .group-Aone, .group-Bone, .group-Cone,
+    .group-Done, .group-Eone, .group-Fone,
+    .group-Gone, .group-Hone, .group-Ione {
+      background: #2a241e;
+      padding: 30px 22px;
+      border-radius: 18px;
+      text-align: center;
+      flex: 1 1 200px;
+      max-width: 260px;
+    }
+    .group-Aone h4, .group-Bone h4, .group-Cone h4,
+    .group-Done h4, .group-Eone h4, .group-Fone h4,
+    .group-Gone h4, .group-Hone h4, .group-Ione h4 {
+      color: #fff;
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+    .group-Apone, .group-Aptwo { color: #b5aea5; font-size: 0.9rem; }
+    .view-practice {
+      background: transparent;
+      border: 2px solid #a0876e;
+      color: #fff;
+      padding: 16px 40px;
+      border-radius: 60px;
+      font-weight: 600;
+      display: block;
+      margin: 20px auto 0;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    /* meet lawyers */
+    .met {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 16px 10px;
+      gap: 20px;
+    }
+    .lawyer h3 { color: #1e1a16; font-size: 2.2rem; }
+    .dolor { color: #3e3831; font-size: 1rem; line-height: 1.6; }
+
+    /* three pics */
+    .pic-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 10px 20px;
+    }
+    .bg-one, .bg-two, .bg-three {
+      background: #d9d2c5;
+      padding: 50px 30px 30px;
+      border-radius: 24px;
+      flex: 1 1 180px;
+      min-width: 160px;
+      text-align: center;
+    }
+    .bg-one h4, .bg-two h4, .bg-three h4 { color: #1e1a16; font-size: 1.2rem; }
+    .bg-one p, .bg-two p, .bg-three p { color: #3e3831; font-weight: 500; }
+
+    /* second large */
+    .second-large {
+      background: #1e1a16;
+      border-radius: 40px;
+      padding: 40px 30px;
+      margin: 20px;
+      text-align: center;
+    }
+    .testi { color: #a0876e; font-size: 2.4rem; }
+    .mau { color: #ddd; font-size: 1.1rem; line-height: 1.6; }
+    .jan { color: #a0876e; font-weight: 600; }
+
+    /* logos */
+    .father-logosection {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 30px 40px;
+      padding: 30px 20px;
+    }
+    .father-logosection img { max-height: 40px; opacity: 0.7; }
+
+    /* table / consultation */
+    .table-section {
+      background: #1e1a16;
+      border-radius: 40px;
+      margin: 20px;
+      padding: 20px;
+    }
+    .table-color { max-width: 1200px; margin: 0 auto; }
+    .big-father {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .sun { flex: 1 1 300px; color: #eee; }
+    .sun h2 { font-size: 2.8rem; margin-left: 0; }
+    .locate-office, .contact-one {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 16px 0 6px;
+    }
+    .offi, .cont, .hour { color: #fff; font-size: 1.2rem; }
+    .north, .info-company, .saturday { color: #b5aea5; margin-left: 70px; }
+    form {
+      background: #fff;
+      border-radius: 24px;
+      padding: 30px 20px;
+      flex: 2 1 400px;
+    }
+    .first-one { flex: 1 1 140px; }
+    .second-boss { display: flex; flex-wrap: wrap; gap: 12px; padding: 0 10px; }
+    .third-one { padding: 0 10px; }
+    label { font-weight: 500; color: #1e1a16; display: block; margin: 6px 0 4px; }
+    input {
+      width: 100%;
+      padding: 12px 12px;
+      border: 1px solid #ccc;
+      border-radius: 40px;
+      background: #f5f1eb;
+    }
+    .req {
+      background: #a0876e;
+      border: none;
+      padding: 16px 40px;
+      border-radius: 60px;
+      color: #fff;
+      font-weight: 600;
+      margin: 10px 0 0 12px;
+      cursor: pointer;
+    }
+
+    /* footer */
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      background: #2f2a23;
+      padding: 40px 20px 30px;
+      gap: 30px;
+    }
+    footer a { display: block; color: #ccc; text-decoration: none; margin: 6px 0; }
+    .purus { color: #ccc; line-height: 1.6; }
+    .boss { display: flex; gap: 12px; flex-wrap: wrap; }
+    .boss img { width: 32px; }
+    .north-one { color: #ccc; line-height: 1.6; }
+    .plus-two { display: inline-block; margin-left: 10px; color: #ccc; }
+    .boss-ended {
+      background: #2f2a23;
+      padding: 0 20px 30px;
+      text-align: center;
+    }
+    .last-line {
+      height: 1px;
+      background: #4d453c;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .ended-now {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      color: #b5aea5;
+      font-size: 0.9rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      gap: 12px;
+    }
+    .policy-sis { color: #b5aea5; }
+
+    /* mobile tweaks */
+    @media (max-width: 768px) {
+      .parent { flex-direction: column; align-items: stretch; text-align: center; }
+      .anker { justify-content: center; }
+      .iconbutton { justify-content: center; }
+      .deserve, .fair { font-size: 2.5rem; }
+      .nextsection { justify-content: center; }
+      .lion { flex-direction: column; align-items: flex-start; }
+      .big-head { flex-direction: column; }
+      .father-inspect { flex-wrap: wrap; gap: 16px; }
+      .head-icons, .head-iconstwo, .head-iconsthree { flex-direction: column; align-items: center; }
+      .group-Aone, .group-Bone, .group-Cone,
+      .group-Done, .group-Eone, .group-Fone,
+      .group-Gone, .group-Hone, .group-Ione { max-width: 100%; width: 100%; }
+      .met { flex-direction: column; align-items: flex-start; }
+      .pic-head { flex-direction: column; align-items: center; }
+      .bg-one, .bg-two, .bg-three { width: 100%; }
+      .big-father { flex-direction: column; }
+      .sun h2 { font-size: 2rem; margin-left: 0 !important; }
+      .north, .info-company, .saturday { margin-left: 0; }
+      form { width: 100%; margin-left: 0; }
+      footer { flex-direction: column; align-items: center; text-align: center; }
+      .ended-now { flex-direction: column; align-items: center; }
+      .father-logosection { gap: 20px; }
+      .second-large { margin: 10px; }
+    }
+    @media (max-width: 480px) {
+      .deserve, .fair { font-size: 2rem; }
+      .button1, .button2 { width: 100%; text-align: center; }
+      .herosection-buttons { flex-direction: column; }
+      .practice h1 { font-size: 2rem; }
+      .table-section { margin: 10px; padding: 10px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- header -->
+  <div class="parent">
+    <div class="img"><img src="./logo-light (1).svg" alt="Justice" /></div>
+    <div class="anker">
+      <a href="#" style="color:white">Home</a>
+      <a href="./service.html">Service</a>
+      <a href="./about.html">About</a>
+      <a href="./news.html">News</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+    <div class="iconbutton">
+      <i style="color:white" class="fa fa-search"></i>
+      <button>+308 093 0213</button>
+    </div>
+  </div>
+
+  <!-- hero -->
+  <section class="imgg">
+    <div class="heading1and2">
+      <h1 class="deserve">You Deserve</h1>
+      <h1 class="fair">Fair Trial</h1>
+      <p class="legal">Get free legal advise from our experienced lawyers</p>
+      <div class="herosection-buttons">
+        <button class="button1">Free Consultation</button>
+        <button class="button2">Learn More</button>
+      </div>
+      <div class="line"></div>
+      <div class="nextsection">
+        <div><i class="fa fa-check-circle-o one"></i><span style="color:#A0876E;">Book an</span> appointment</div>
+        <div><i class="fa fa-credit-card-alt two"></i><span style="color:#A0876E;">Free case</span> evaluation</div>
+        <div><i class="fa fa-calculator three"></i><span style="color:#A0876E;">Pay the bill</span> online</div>
+      </div>
+      <div class="lion">
+        <div class="lionson"><h3>Legal advise and</h3><h3>other assistance</h3></div>
+        <div class="dau">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed <br> diam nonumy eirmod tempor invidunt ut labore et dolore <br> magna aliquyam erat, sed diam voluptua vero eos et <br> accusam et justo duo.</div>
+      </div>
+
+      <!-- third & fourth -->
+      <div class="big-head">
+        <div class="headof-thirdfourth">
+          <div class="third-parent"><i class="fa fa-gavel my-hamour"></i><h4 class="get">Get Your Legal Advise</h4></div>
+          <div class="tortor"><p>Nibh tortor id aliquet lectus proin nibh. Pretium quam <br> vulputate dignissim suspendisse condimentum bibendum.</p></div>
+          <br>
+          <div class="fourth"><i class="fa fa-database database"></i><h4 class="rates">Discounted Rates</h4></div>
+          <div class="morbi">Facilisi morbi tempus iaculis urna id volutpat lacus laoreet <br> non. At urna condimentum mattis pellentesque id nibh.</div>
+        </div>
+        <div class="headof-fifthsixth">
+          <div class="fifth-parent"><i class="fa fa-users people"></i><h4 class="expert">Work With Experts</h4></div>
+          <div class="diam"><p>Diam maecenas ultricies mi eget mauris pharetra et ultrices <br> neque. Sed sed risus pretium quam vulputate dignissim.</p></div>
+          <br>
+          <div class="sixth-parent"><i class="fa fa-folder-open folder"></i><h4 class="review">Review Documents</h4></div>
+          <div class="congue"><p>Congue quisque egestas diam in arcu cursus euismod. <br> Semper eget duis at tellus at urna condimentum mattis</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- stats -->
+  <div class="father-inspect">
+    <div><h4>123K</h4><p>Trusted Clients</p></div>
+    <div><h4>98%</h4><p>Successful Case</p></div>
+    <div><h4>$123M</h4><p>Money Case</p></div>
+    <div><h4>200</h4><p>Case Closed</p></div>
+  </div>
+
+  <!-- medium background -->
+  <div class="medium-background">
+    <div class="medium-color">
+      <div class="line-two"></div>
+      <div class="practice"><h1>Legal Practice Areas</h1></div>
+      <div class="both-head"><p class="maecenas">Maecenas interdum lorem eleifend orci aliquam mollis. Aliquam non rhoncus magna Suspendisse aliquet</p><p class="tincidunt">tincidunt enimut commodo elit feugiat aecenas nec enim.</p></div>
+      <br>
+
+      <!-- row 1 -->
+      <div class="head-icons">
+        <div class="group-Aone"><i class="fa fa-home" style="font-size:40px;color:#A0876E;"></i><br><br><h4 class="family">Family Law</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+        <div class="group-Bone"><i class="fa fa-wifi" style="font-size:35px;color:#A0876E;"></i><br><br><h4 class="imigrate">Imigration</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+        <div class="group-Cone"><i class="fa fa-shopping-cart" style="font-size:40px;color:#A0876E;"></i><br><br><h4 class="law">Consumar law</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+      </div>
+      <br>
+      <!-- row 2 -->
+      <div class="head-iconstwo">
+        <div class="group-Done"><i class="fa fa-university" style="font-size:35px;color:#A0876E;"></i><br><br><h4 class="bonk">Banking & Finance</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+        <div class="group-Eone"><i class="fa fa-balance-scale" style="font-size:40px;color:#A0876E;"></i><br><br><h4 class="civil">Civil Law</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+        <div class="group-Fone"><i class="fa fa-user-plus" style="font-size:40px;color:#A0876E;"></i><br><br><h4 class="insurance">Insurance Law</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+      </div>
+      <br>
+      <!-- row 3 -->
+      <div class="head-iconsthree">
+        <div class="group-Gone"><i class="fa fa-car" style="font-size:35px;color:#A0876E;"></i><br><br><h4 class="acci">Car accident</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+        <div class="group-Hone"><i class="fa fa-building" style="font-size:35px;color:#A0876E;"></i><br><br><h4 class="proper">Property law</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+        <div class="group-Ione"><i class="fa fa-user" style="font-size:40px;color:#A0876E;"></i><br><br><h4 class="corp">Corporate Law</h4><br><p class="group-Apone">Aenean non accumsan antacumsan sem</p><p class="group-Aptwo">tempus porta nec sit amet est.</p></div>
+      </div>
+      <br><br>
+      <button class="view-practice">VIEW ALL PRACTICE AREAS</button>
+    </div>
+  </div>
+
+  <!-- meet lawyers -->
+  <div class="met">
+    <div class="lawyer"><h3>Meet our Lawyers</h3></div>
+    <div class="dolor">Lorem ipsum dolor sit amet, consetetur sadipscing <br> elitr, sed diam nonumy eirmod tempor invidunt ut <br> labore et dolore magna aliquyam erat, sed diam <br> voluptua.</div>
+  </div>
+
+  <!-- three pictures -->
+  <div class="pic-head">
+    <div class="bg-one"><h4 class="gran">Eugene Grand</h4><br><p class="part">Partner</p></div>
+    <div class="bg-two"><h4 class="carol">Danielle Carrol</h4><br><p class="lit-part">Partner</p></div>
+    <div class="bg-three"><h4 class="jordan">George Jordan</h4><br><p class="big-part">Partner</p></div>
+  </div>
+
+  <!-- second large -->
+  <div class="second-large">
+    <h2 class="testi">Testimonials</h2><br><br>
+    <p class="mau">Mauris imperdiet orci dapibus, commodo <br> libero nec, interdum tortor. Morbi in nibh <br> faucibus, iaculis lorem vitae, cursus velit. <br> Mauris in fringilla velit.</p><br><br>
+    <p class="jan">Jenny Doe, CEO Company Inc.</p>
+  </div>
+
+  <!-- logos -->
+  <div class="father-logosection">
+    <div><img src="./page-1.png" class="ipsum-one" alt="logo"></div>
+    <div><img src="./page-2.png" class="ipsum-two" alt="logo"></div>
+    <div><img src="./page-3.png" class="ipsum-three" alt="logo"></div>
+    <div><img src="./page-4.png" class="ipsum-four" alt="logo"></div>
+    <div><img src="./page-5.png" class="ipsum-five" alt="logo"></div>
+    <div><img src="./page-6.png" class="ipsum-six" alt="logo"></div>
+  </div>
+
+  <!-- table section -->
+  <div class="table-section">
+    <div class="table-color">
+      <div class="big-father">
+        <div class="sun">
+          <br><br><br><br><br><br><br><br><br><br><br><br>
+          <h2>Get a Personal</h2>
+          <h2>Consultation</h2><br><br>
+          <div class="locate-office"><i class="fa fa-map-marker" style="color:#A0876E;font-size:30px;"></i><h4 class="offi">Office</h4></div>
+          <p class="north">304 North Cardinal St. Dorchester <br>Center, MA 02124</p>
+          <div class="contact-one"><i class="fa fa-envelope-o" style="color:#A0876E;font-size:30px;"></i><h4 class="cont">contact</h4></div><br>
+          <p class="info-company">info@company.com <br>contact@company.com</p>
+          <div class="contact-one"><i class="fa fa-clock-o" style="color:#A0876E;font-size:30px;"></i><h4 class="hour">Open Hours</h4></div><br>
+          <p class="saturday">Monday-Saturday 8 am – 6pm<br>Sunday 11am – 4pm</p><br><br>
+        </div>
+
+        <form>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-evenly;">
+            <div class="first-one"><label class="name-new">Name</label><br><input class="place-one" type="text" placeholder="john Doe"></div>
+            <div class="first-one"><label class="phone-new">phone</label><br><input class="place-two" type="text" placeholder="(+63) 555 1212"></div>
+          </div>
+          <div class="second-boss">
+            <div class="first-one"><label class="email-new">Email Address</label><br><input class="place-three" type="text" placeholder="john.doe@gmail.com"></div>
+            <div class="first-one"><label class="ser-new">service</label><br><input class="place-four" type="text" placeholder="Insurance law"></div>
+          </div>
+          <br>
+          <div class="third-one"><label>Subject</label><br><input class="place-five" type="text" placeholder="Insurance Dispute Information"></div>
+          <br>
+          <div class="third-one"><label>Paragraph Text</label><br><input class="place-six" type="text"></div>
+          <br><br>
+          <button class="req">Request a quote</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer>
+    <div class="f-one">
+      <br><br><img class="disk" src="./second one.png" alt="logo"><br><br><br>
+      <p class="purus">Egestas purus viverra accumsan in nis in metus dictum at <br> tempor commodo sagittis nisl rhoncus mattis rhoncus <br> urna neque viverra.</p><br><br>
+      <div class="boss"><img class="face-two" src="./face.png" alt="fb"><img class="twitter" src="./twitte.png" alt="tw"><img class="insta-two" src="./insta.png" alt="ig"><img class="youtube-two" src="./youtue.png" alt="yt"></div>
+    </div>
+    <div class="f-two"><br><br><br><br><br><h3 class="view-two">Over View</h3><br><a class="over-section" href="#">Home</a><a class="over-section" href="#">Services</a><a class="over-section" href="#">About Us</a><a class="over-section" href="#">Blog</a></div>
+    <div class="f-three"><br><br><br><br><br><h3 class="mate">Information</h3><br><a class="over-section" href="#">Faq</a><a class="over-section" href="#">Site map</a><a class="over-section" href="#">Cookie Policy</a><a class="over-section" href="#">Contact Us</a></div>
+    <div class="f-four"><br><br><br><br><br><h3 class="head-two">Head Office</h3><br><p class="north-one">304 North Cardinal St. <br> Dorchester Center, MA <br> 02124</p><br>
+      <div style="display:flex;gap:10px;"><i style="color:#93785D;background:#3A352E;padding:13px;border-radius:8px;" class="fa fa-phone"><p class="plus-two">(+123 456 7890)</p></i></div>
+      <i style="color:#93785D;padding:11px;background:#3A352E;border-radius:8px;" class="fa fa-envelope"><p class="plus-two">Info@mymail.com</p></i>
+    </div>
+  </footer>
+
+  <div class="boss-ended">
+    <br><br><br>
+    <div class="last-line"></div><br><br><br>
+    <div class="ended-now">
+      <div class="right">Copyright © 2026 - WordPress Theme by CreativeThemes</div>
+      <div class="policy-sis">Terms & Conditions | Privacy Policy</div>
+    </div>
+  </div>
+
+</body>
+</html>
