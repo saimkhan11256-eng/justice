@@ -1,0 +1,1127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* /////////////////////////////////////////////////////// header styling start////////////////////////////////////////////////////////// */
+
+
+.parent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 30px;
+    
+}
+
+a{
+    text-decoration: none;
+    color: #B5B1A9;
+    
+}
+.anker{
+    
+    display: flex;
+    margin-right: 20%;
+    gap: 40px;
+    font-size: 20px;
+}
+.anker a:hover{
+    color: white;
+
+}
+.img{
+    width: 150px;
+}
+.imgg{
+    background-image: url(./smiling-professor-smoking-a-pipe-and-reading-RM4E52Y@2x.jpg);
+    height: 130vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: -80px;
+}
+/* icon and button both styling */
+.iconbutton{
+    display: flex;
+    gap: 20px;
+}
+ .iconbutton button{
+    border: none;
+    background-color: #4a4947;
+    border-radius: 17px;
+    color: white;
+    margin-top: 10px;
+    padding: 12px;
+    font-size: 15px;
+}
+button:hover{
+    background-color: #A0876E;
+    color: white;
+}
+i{
+    margin-top: 20px;
+}
+/* icon and button both styling */
+ /* /////////////////////////////////////////////////////// header styling ended////////////////////////////////////////////////////////// */
+
+
+
+
+ /* /////////////////////////////////////////////////////// hero section start////////////////////////////////////////////////////// */
+.heading1and2{
+    
+    font-size: 45px;
+    color: white;
+
+}
+
+
+.deserve{
+    padding-top: 220px;
+    margin-left: 60px;
+}
+.fair{
+    margin-left: 60px;
+}
+.legal{
+    margin-left: 60px;
+     font-size: 25px;
+    margin-top: 20px;
+    
+}
+
+.herosection-buttons{
+    margin-top: 20px;
+    margin-left: 50px;
+    
+    
+}
+.herosection-buttons button{
+    padding: 13px;
+font-size: 15px;
+border: none;
+border-radius: 7px;
+}
+.button1{
+    background-color: #A0876E;
+    color: white;
+}
+.button1:hover{
+background-color: #4A413A;
+color: white;
+}
+.button2{
+    background-color: #4a4947;
+    color: white;
+}
+.button2:hover{
+    background-color: #A0876E;
+    color:white ;
+}
+
+.nextsection{
+    display: flex;
+    justify-content: space-around;
+    font-size: 30px;
+    align-items: center;
+}
+ .secone{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+ }
+.sectwo{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+ }
+.secthree{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+ }
+.one{
+    margin-top: -1px;
+    background-color: #A0876E;
+    padding: 15px;
+    border-radius: 50%;
+    
+}
+.two{
+    margin-top: -3px;  
+    background-color: #A0876E;
+     padding: 15px;
+    border-radius: 40%
+}
+
+.three{
+    margin-top: -3px;  
+    background-color: #A0876E;
+     padding: 15px;
+    border-radius: 50%
+}
+
+.line{
+    border: 1px solid grey;
+    width: 90%;
+    margin-top: 50px;
+   margin-left: 20px;
+}
+
+
+.lion{
+    display: flex;
+    justify-content: space-between;
+    background-color:#F1F1F1;
+    padding: 6%;
+    margin-top: -23px;
+   
+    
+}
+.lionson{
+    
+    color: #5C544D;
+    font-size: 40px;
+    
+
+}
+.dau{
+    color:#3F4245;
+    font-size: 23px;
+    line-height: 1.5;
+  
+}
+/* /////////////////////////////////////////////////////// hero section ended////////////////////////////////////////////////////// */
+
+
+
+/* /////////////////////////////////////////////////////// next hero section start//////////////////////////////////////////////////// */
+
+.third-parent{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.my-hamour{
+    margin-right: 20px;
+    color: #5C544D;
+    margin-left: 60px;
+    font-size: 12px;
+}
+    
+
+.get{
+    color: #5C544D;
+    font-size: 30px;
+    margin-left: 26px;
+}
+.tortor{
+    color:#3F4263;
+    font-size: 16px;
+    margin-left: 170px;
+    line-height: 1.5;
+    margin-top: 13px;
+    font-family: sans-serif;
+}
+
+
+
+
+
+
+
+.fourth{
+     display: flex;
+    align-items: center;
+    gap: 25px;
+    
+
+}
+
+.database{
+     margin-right: 20px;
+    color: #5C544D;
+    margin-left: 60px;
+    font-size: 12px;
+
+}
+.rates{
+ color: #5C544D;
+    font-size: 30px;
+    margin-left: 26px;
+}
+.morbi{
+color:#3F4263;
+    font-size: 16px;
+    margin-left: 170px;
+    line-height: 1.5;
+    margin-top: 13px;
+    font-family: sans-serif;
+}
+
+
+/* //////////////////////////////////////////////// between fourth and fifth///////////////////////////////// */
+
+
+.fifth-parent{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.people{
+    margin-right: 20px;
+    color: #5C544D;
+    margin-left: 60px;
+  
+}
+    
+
+.expert{
+    color: #5C544D;
+    font-size: 30px;
+    margin-left: 26px;
+}
+.diam{
+    color:#3F4263;
+    font-size: 16px;
+    margin-left: 170px;
+    line-height: 1.5;
+    margin-top: 13px;
+    font-family: sans-serif;
+}
+
+
+
+
+
+
+
+.sixth-parent{
+     display: flex;
+    align-items: center;
+    gap: 25px;
+    
+
+}
+
+.folder{
+     margin-right: 20px;
+    color: #5C544D;
+    margin-left: 60px;
+    font-size: 12px;
+
+}
+.review{
+ color: #5C544D;
+    font-size: 30px;
+    margin-left: 26px;
+}
+.congue{
+color:#3F4263;
+    font-size: 16px;
+    margin-left: 170px;
+    line-height: 1.5;
+    margin-top: 13px;
+    font-family: sans-serif;
+}
+
+
+.big-head{
+    display: flex;
+    padding-bottom: 50px;
+}
+
+/* /////////////////////////////////////////////////////// next hero section ended//////////////////////////////////////////////////// */
+
+/* /////////////////////////////////////////////////////// block hero section start//////////////////////////////////////////////////// */
+
+
+.father-inspect{
+    display: flex;
+    justify-content: space-between;
+    background-color: #5C544D;
+    padding: 90px;
+    width: 85%;
+    margin: auto;
+  
+    border-radius: 10px;
+}
+
+.ab{
+    color: white;
+    font-size: 60px;
+}
+.trusted{
+    color: #CECCCA;
+    font-size: 22px;
+}
+
+
+.ba{
+    color: white;
+    font-size: 60px;
+}
+.case{
+    color: #CECCCA;
+    font-size: 22px;
+}
+
+
+
+
+.bc{
+    color: white;
+    font-size: 60px;
+}
+.money{
+    color: #CECCCA;
+    font-size: 22px;
+    margin-left: 35px;
+}
+
+
+
+
+.ac{
+    color: white;
+    font-size: 60px;
+}
+.closed{
+    color: #CECCCA;
+    font-size: 22px;
+}
+/* /////////////////////////////////////////////////////// block hero section ended//////////////////////////////////////////////////// */
+
+
+
+/* /////////////////////////////////////////////////////// next background image start//////////////////////////////////////////////// */
+
+.medium-background{
+    background-image: url(./legal-practice-area-cover@2x.webp);
+    height: 230vh;
+    
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+   
+
+}
+.practice{
+    color: white;
+    text-align: center;
+    margin: auto;
+    font-size: 25px;
+}
+
+.line-two{
+    border: 3px solid grey;
+    width: 10%;
+    margin: auto;
+    margin-top: 50px;
+   
+}
+
+
+.maecenas{
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+}
+.tincidunt{
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+}
+
+    /* /////////////////////////////////////////// row 1 start///////////////////////// */
+
+.head-icons{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.group-Aone{
+    width: 33.3%;
+}
+
+.house{
+    font-size: 12px;
+}
+
+.family{
+    font-size: 25px;
+    color: white;
+}
+
+.group-Apone{
+    color: #B9B7B6;
+    font-family: sans-serif;
+    line-height: 1.8;
+    width: 100%;
+}
+.group-Aptwo{
+    color: #B9B7B6 ;
+    font-family: sans-serif;
+}
+
+
+
+
+.group-Bone{
+    width: 33.3%;
+}
+.imigrate{
+    color:white ;
+    font-size: 25px;
+}
+
+
+
+
+
+.group-Cone{
+    width: 33.3%;
+}
+.law{
+    color: white;
+    font-size: 25px;
+}
+
+
+ /* /////////////////////////////////////////// row 1 ended///////////////////////// */
+
+ /* /////////////////////////////////////////// row 2 start///////////////////////// */
+
+.head-iconstwo{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.group-Done{
+    width: 33.3%;
+}
+
+
+
+.bonk{
+    font-size: 25px;
+    color: white;
+}
+
+.group-Apone{
+    color: #B9B7B6;
+    font-family: sans-serif;
+    line-height: 1.8;
+    width: 100%;
+}
+.group-Aptwo{
+    color: #B9B7B6 ;
+    font-family: sans-serif;
+}
+
+
+
+
+.group-Eone{
+    width: 33.3%;
+}
+.civil{
+    color:white ;
+    font-size: 25px;
+}
+
+
+.group-Fone{
+    width: 33.3%;
+}
+.insurance{
+    color: white;
+    font-size: 25px;
+}
+
+ /* /////////////////////////////////////////// row 2 ended///////////////////////// */
+
+ /* /////////////////////////////////////////// row 3 start///////////////////////// */
+
+.head-iconsthree{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.group-Gone{
+    width: 33.3%;
+}
+
+
+
+.acci{
+    font-size: 25px;
+    color: white;
+}
+
+.group-Apone{
+    color: #B9B7B6;
+    font-family: sans-serif;
+    line-height: 1.8;
+    width: 100%;
+}
+.group-Aptwo{
+    color: #B9B7B6 ;
+    font-family: sans-serif;
+}
+
+
+
+
+.group-Hone{
+    width: 33.3%;
+}
+.proper{
+    color:white ;
+    font-size: 25px;
+}
+
+
+.group-Ione{
+    width: 33.3%;
+}
+.corp{
+    color: white;
+    font-size: 25px;
+}
+ /* /////////////////////////////////////////// row 3 ended///////////////////////// */
+ 
+
+ /* /////////////////////////////////////////// button css///////////////////////// */
+.view-practice{
+    display: block;
+    margin: auto;
+    font-family: sans-serif;
+    background-color: #A0876E;
+    border: none;
+    padding: 16px;
+    font-size: 20px;
+    width: 25%;
+    border-radius: 10PX;
+    color: white;
+    
+}
+.view-practice:hover{
+    background-color: #93785D;
+    color: white;
+}
+
+
+/* /////////////////////////////////  less opacity of medium background image///////////// */
+.medium-color{
+    background:rgba(0, 0, 0, 0.605);
+    height: 230vh;
+}
+/* /////////////////////////////////  less opacity of medium background image///////////// */
+
+
+ /* //////////////////// meet our lawyers start////////////// */
+
+.met{
+    display: flex;
+    justify-content: space-between;
+    background-color:#F1F1F1;
+    padding: 6%;
+    margin-top: -23px;
+    padding-bottom: 27%;
+   
+    
+}
+.lawyer{
+    
+    color: #5C544D;
+    font-size: 40px;
+    margin-top: 30px;
+    
+
+}
+.dolor{
+    color:#3F4245;
+    font-size: 23px;
+    line-height: 1.6;
+  
+}
+/* //////////////////// meet our lawyers ended////////////// */
+
+    /* /////////////  three pictures section star//////////////////  */
+
+.pic-head{
+    display: flex;
+    justify-content: space-around;
+    margin-top: -230px;
+    
+} 
+
+.bg-one{
+    background-image:url(./pic-1.jpg) ;
+    width: 30%;
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right;
+    border-radius: 10px;
+ }
+
+.gran{
+    color: #FFFFFF;
+       margin-top: 110%;
+    margin-left: 20px;
+    font-size: 25px;
+}
+.part{
+    color: #88735E;
+     margin-left: 20px ;
+    font-family: sans-serif;
+    margin-top: -10px;
+    font-size: 15px;
+}
+
+
+                /* ///////////////// */
+.bg-two{
+    background-image: url(./pic-2.jpg);
+     width: 30%;
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.carol{
+    color:#FFFFFF ;
+    margin-top: 110%;
+    margin-left: 20px;
+    font-size: 25px;
+}
+.lit-part{
+    color: #88735E;
+    margin-left: 20px ;
+    font-family: sans-serif;
+    margin-top: -10px;
+    font-size: 15px;
+}
+
+
+          /* ///////////////// */
+
+.bg-three{
+    background-image: url(./team-member-3@2x.jpg);
+      width: 30%;
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+     background-position: center;
+       border-radius: 10px;
+}
+.jordan{
+    color: #FFFFFF;
+    margin-top: 110%;
+    margin-left: 20px;
+    font-size: 25px;
+}
+.big-part{
+    color: #88735E;
+    margin-left: 20px ;
+    font-family: sans-serif;
+    margin-top: -10px;
+    font-size: 15px;
+}
+
+
+       /* ///////////////// */
+    
+    /* /////////////  three pictures section ended//////////////////  */
+
+    /* ///////////// second big picture section start//////////////////  */
+    .second-large{
+        
+        background-image: url(./hhh.png);
+        width: 100%;
+        height: 110vh;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin-left: 500px;
+        background-color: black;
+        padding-top: 10%;
+        margin: auto;
+        
+    }
+
+.testi{
+    color: #A0876E;
+    font-size: 60px;
+    margin-left: 95px;
+}
+.mau{
+    color: #D1D1D1;
+    font-size: 30px;
+    font-family: sans-serif;
+    line-height: 1.6;
+     margin-left: 100px;
+    
+}
+.jan{
+    color: #FFFFFF;
+    font-family: sans-serif;
+    font-size: 25px;
+     margin-left: 100px;
+    
+}
+/* ///////////// second big picture section ended//////////////////  */
+
+
+/* <!-- ///////////// logo section ended////////////////// --> */
+
+
+/* <!-- ///////////// table section start////////////////// --> */
+
+
+
+
+
+.father-logosection{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin-top: 130px;
+    margin-bottom: 100px;
+}
+
+
+.chold-one{
+ font-size: 20px;
+}
+.ipsum-one{
+width: 70%;
+}
+
+
+.chold-two{
+    margin-top: 0px;
+}
+
+.ipsum-two{
+color: #5E5E5E;
+width: 70%;
+ 
+}
+
+.chold-three{
+   margin-top: -5px;
+}
+
+.ipsum-three{
+width: 70%;
+
+}
+
+.chold-four{
+ margin-top: -3px;   
+}
+
+.ipsum-four{
+width: 70%;
+
+}
+.chold-five{
+    margin-top: -10px;
+}
+
+.ipsum-five{
+width: 70%;
+
+}
+
+.chold-six{
+   margin-top: -1px;
+}
+
+.ipsum-six{
+width: 70%;
+
+}
+
+
+/* <!-- ///////////// logo section start////////////////// --> */
+
+.table-section{
+    background-image: url(./bg\ img.webp);
+    width: 100%;
+    height: 165vh;
+}
+.table-color{
+      background:rgba(0, 0, 0, 0.765);
+    height: 165vh;
+}
+
+.locate-office{
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+}
+.offi{
+    color:  #FFFFFF ;
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 13px;
+}
+.north{
+    color:  #FFFFFF ;
+    margin-top: 20px;
+    margin-left: 115px;
+    font-family: sans-serif;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+
+
+.contact-one{
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+}
+.cont{
+  color:  #FFFFFF ;
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 13px;  
+}
+
+.info-company{
+    color:#FFFFFF ;
+    margin-left: 130px;
+    font-family: sans-serif;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+.contact-one{
+    display: flex;
+    margin-top: 20px;
+    align-items: center; 
+}
+
+.hour{
+  color:  #FFFFFF ;
+    font-size: 25px;
+    margin-left: 30px;
+    margin-top: 13px;  
+}
+
+.saturday{
+    color:#FFFFFF ;
+    margin-left: 130px;
+    font-family: sans-serif;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+
+/* ///////////////////// */
+*{
+    border: none;
+}
+
+
+.boss{
+    display: flex;
+    justify-content: space-evenly;
+    font-family: sans-serif;
+    gap: 30px;
+    
+}
+.second-boss{
+     display: flex;
+    justify-content: space-evenly;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+.place-one{
+    padding: 18px;
+    margin-top: 5px;
+    border-radius: 6px;
+     background-color: #F7F5F4;
+     
+}
+.first-one{
+    margin-top: 30px;
+}
+second-one{
+    margin-top: 20px;
+}
+.place-two{
+    padding: 18px;
+    margin-top: 5px;
+    border-radius: 6px;
+     background-color: #F7F5F4;
+}
+.place-three{
+    padding: 18px;
+    margin-top: 5px;
+    border-radius: 6px;
+     background-color: #F7F5F4;
+}
+.place-four{
+    padding: 18px;
+    margin-top: 5px;
+    border-radius: 6px;
+     background-color: #F7F5F4;
+}
+
+
+.third-one{
+    margin-left: 40px;
+    font-family: sans-serif;
+    
+}
+
+.place-five{
+    width: 85%;
+    padding: 20px;
+    margin-top: 5px;
+     border-radius: 6px;
+     margin-left: 20px;
+      background-color: #F7F5F4;
+     
+}
+.place-six{
+    padding-bottom: 140px;
+    width: 85%;
+    margin-top: 10px;
+     border-radius: 6px;
+     margin-left: 15px;
+     background-color: #F7F5F4;
+}
+
+
+.req{
+    display: block;
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 19px;
+    font-size: 15px;
+    margin-top: 5px;
+     border-radius: 6px;
+     background-color: #A0876E;
+     color: white;
+}
+.req:hover{
+ background-color: #5C544D;  
+  color: white; 
+}
+
+/* <!-- ///////////// logo section ended////////////////// --> */
+
+/* //////////////////////// footer start//////////////////// */
+
+.disk{
+    width: 160px;
+    margin-top: 50px;
+}
+.purus{
+    font-family: sans-serif;
+    color: #979591;
+    line-height: 1.5;
+}
+.boss{
+    width: 25%;
+    gap: 10px;
+}
+.view-two{
+    font-family: sans-serif;
+    color: white;
+}
+.mate{
+    font-family: sans-serif;
+     color: white;
+}
+.head-two{
+    font-family: sans-serif;
+     color: white;
+}
+.north-one{
+    color:#979591 ;
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+.face-two{
+    border-radius: 50%;
+}
+.youtube-two{
+     border-radius: 50%;
+}
+.insta-two{
+     border-radius: 50%;
+}
+.twitter{
+    border-radius: 50%;
+}
+
+.over-section{
+    display: flex;
+    color:  #979591 ;
+    line-height: 1.5;
+    font-family: sans-serif;
+}
+
+
+.plus-two{
+    margin-left: 30px;
+    color: white;
+    margin-top: -15px;
+    font-family: sans-serif;
+}
+.com-one{
+    background-color: #3A352E;
+    padding: 12px;
+     padding-left: 25px;
+    padding-right: 20px;
+    border-radius: 8px;
+}
+/* /////////////////////// */
+.boss-ended{
+background-color: #2F2A23;
+    padding-bottom: 4%;
+    width: 100%;
+}
+
+.last-line{
+     border: 1px solid grey;
+    width: 90%;
+    margin: auto;
+    margin-top: -15px;
+}
+
+.ended-now{
+    display: flex;
+    justify-content: space-around;
+    gap: 28%;
+
+}
+.right{
+    color: #979591;
+    font-family: sans-serif;
+}
+.policy-sis{
+ color: #979591;   
+  font-family: sans-serif;
+}
